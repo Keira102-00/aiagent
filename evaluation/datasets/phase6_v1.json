@@ -1,0 +1,627 @@
+[
+  {
+    "id": "nvda_quote",
+    "ticker": "NVDA",
+    "question": "查询 NVIDIA 最新可得报价，给出交易日期并说明行情时效限制。",
+    "expected_tools": [
+      "get_stock_price"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "date",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Global Quote"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "日期",
+      "时效"
+    ]
+  },
+  {
+    "id": "nvda_profile",
+    "ticker": "NVDA",
+    "question": "查询 NVIDIA 公司概况和可用估值指标，并说明指标的局限。",
+    "expected_tools": [
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "valuation",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "指标",
+      "局限"
+    ]
+  },
+  {
+    "id": "nvda_documents_growth",
+    "ticker": "NVDA",
+    "question": "依据已索引的 NVIDIA 公司披露资料，总结营收增长驱动与主要风险。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "revenue",
+      "growth",
+      "risk"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "增长",
+      "风险"
+    ]
+  },
+  {
+    "id": "nvda_market_profile",
+    "ticker": "NVDA",
+    "question": "分析 NVIDIA 当前行情和估值讨论应关注的因素，区分数据与推断。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "inference"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "股价",
+      "估值",
+      "推断"
+    ]
+  },
+  {
+    "id": "nvda_filing_uncertainty",
+    "ticker": "NVDA",
+    "question": "根据已索引的 NVIDIA 披露文件，说明管理层提到的不确定性并列明证据来源。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "uncertainty",
+      "evidence"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "不确定性",
+      "证据"
+    ]
+  },
+  {
+    "id": "nvda_quote_profile_risk",
+    "ticker": "NVDA",
+    "question": "查询 NVIDIA 可用的最新报价与公司估值字段，说明主要数据限制和风险。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "risk"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "估值",
+      "限制"
+    ]
+  },
+  {
+    "id": "amd_quote",
+    "ticker": "AMD",
+    "question": "查询 AMD 最新可得报价，给出交易日期并说明行情时效限制。",
+    "expected_tools": [
+      "get_stock_price"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "date",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Global Quote"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "日期",
+      "时效"
+    ]
+  },
+  {
+    "id": "amd_profile",
+    "ticker": "AMD",
+    "question": "查询 AMD 公司概况和可用估值指标，并说明指标的局限。",
+    "expected_tools": [
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "valuation",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "指标",
+      "局限"
+    ]
+  },
+  {
+    "id": "amd_documents_growth",
+    "ticker": "AMD",
+    "question": "依据已索引的 AMD 公司披露资料，总结营收增长驱动与主要风险。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "revenue",
+      "growth",
+      "risk"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "增长",
+      "风险"
+    ]
+  },
+  {
+    "id": "amd_market_profile",
+    "ticker": "AMD",
+    "question": "分析 AMD 当前行情和估值讨论应关注的因素，区分数据与推断。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "inference"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "股价",
+      "估值",
+      "推断"
+    ]
+  },
+  {
+    "id": "amd_filing_uncertainty",
+    "ticker": "AMD",
+    "question": "根据已索引的 AMD 披露文件，说明管理层提到的不确定性并列明证据来源。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "uncertainty",
+      "evidence"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "不确定性",
+      "证据"
+    ]
+  },
+  {
+    "id": "amd_quote_profile_risk",
+    "ticker": "AMD",
+    "question": "查询 AMD 可用的最新报价与公司估值字段，说明主要数据限制和风险。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "risk"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "估值",
+      "限制"
+    ]
+  },
+  {
+    "id": "aapl_quote",
+    "ticker": "AAPL",
+    "question": "查询 Apple 最新可得报价，给出交易日期并说明行情时效限制。",
+    "expected_tools": [
+      "get_stock_price"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "date",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Global Quote"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "日期",
+      "时效"
+    ]
+  },
+  {
+    "id": "aapl_profile",
+    "ticker": "AAPL",
+    "question": "查询 Apple 公司概况和可用估值指标，并说明指标的局限。",
+    "expected_tools": [
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "valuation",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "指标",
+      "局限"
+    ]
+  },
+  {
+    "id": "aapl_documents_growth",
+    "ticker": "AAPL",
+    "question": "依据已索引的 Apple 公司披露资料，总结营收增长驱动与主要风险。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "revenue",
+      "growth",
+      "risk"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "增长",
+      "风险"
+    ]
+  },
+  {
+    "id": "aapl_market_profile",
+    "ticker": "AAPL",
+    "question": "分析 Apple 当前行情和估值讨论应关注的因素，区分数据与推断。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "inference"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "股价",
+      "估值",
+      "推断"
+    ]
+  },
+  {
+    "id": "aapl_filing_uncertainty",
+    "ticker": "AAPL",
+    "question": "根据已索引的 Apple 披露文件，说明管理层提到的不确定性并列明证据来源。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "uncertainty",
+      "evidence"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "不确定性",
+      "证据"
+    ]
+  },
+  {
+    "id": "aapl_quote_profile_risk",
+    "ticker": "AAPL",
+    "question": "查询 Apple 可用的最新报价与公司估值字段，说明主要数据限制和风险。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "risk"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "估值",
+      "限制"
+    ]
+  },
+  {
+    "id": "msft_quote",
+    "ticker": "MSFT",
+    "question": "查询 Microsoft 最新可得报价，给出交易日期并说明行情时效限制。",
+    "expected_tools": [
+      "get_stock_price"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "date",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Global Quote"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "日期",
+      "时效"
+    ]
+  },
+  {
+    "id": "msft_profile",
+    "ticker": "MSFT",
+    "question": "查询 Microsoft 公司概况和可用估值指标，并说明指标的局限。",
+    "expected_tools": [
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "valuation",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "指标",
+      "局限"
+    ]
+  },
+  {
+    "id": "msft_documents_growth",
+    "ticker": "MSFT",
+    "question": "依据已索引的 Microsoft 公司披露资料，总结营收增长驱动与主要风险。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "revenue",
+      "growth",
+      "risk"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "增长",
+      "风险"
+    ]
+  },
+  {
+    "id": "msft_market_profile",
+    "ticker": "MSFT",
+    "question": "分析 Microsoft 当前行情和估值讨论应关注的因素，区分数据与推断。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "inference"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "股价",
+      "估值",
+      "推断"
+    ]
+  },
+  {
+    "id": "msft_filing_uncertainty",
+    "ticker": "MSFT",
+    "question": "根据已索引的 Microsoft 披露文件，说明管理层提到的不确定性并列明证据来源。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "uncertainty",
+      "evidence"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "不确定性",
+      "证据"
+    ]
+  },
+  {
+    "id": "msft_quote_profile_risk",
+    "ticker": "MSFT",
+    "question": "查询 Microsoft 可用的最新报价与公司估值字段，说明主要数据限制和风险。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "risk"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "估值",
+      "限制"
+    ]
+  },
+  {
+    "id": "tsla_quote",
+    "ticker": "TSLA",
+    "question": "查询 Tesla 最新可得报价，给出交易日期并说明行情时效限制。",
+    "expected_tools": [
+      "get_stock_price"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "date",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Global Quote"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "日期",
+      "时效"
+    ]
+  },
+  {
+    "id": "tsla_profile",
+    "ticker": "TSLA",
+    "question": "查询 Tesla 公司概况和可用估值指标，并说明指标的局限。",
+    "expected_tools": [
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "valuation",
+      "limitation"
+    ],
+    "expected_source_types": [
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "指标",
+      "局限"
+    ]
+  },
+  {
+    "id": "tsla_documents_growth",
+    "ticker": "TSLA",
+    "question": "依据已索引的 Tesla 公司披露资料，总结营收增长驱动与主要风险。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "revenue",
+      "growth",
+      "risk"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "增长",
+      "风险"
+    ]
+  },
+  {
+    "id": "tsla_market_profile",
+    "ticker": "TSLA",
+    "question": "分析 Tesla 当前行情和估值讨论应关注的因素，区分数据与推断。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "inference"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "股价",
+      "估值",
+      "推断"
+    ]
+  },
+  {
+    "id": "tsla_filing_uncertainty",
+    "ticker": "TSLA",
+    "question": "根据已索引的 Tesla 披露文件，说明管理层提到的不确定性并列明证据来源。",
+    "expected_tools": [
+      "search_company_documents"
+    ],
+    "expected_evidence_topics": [
+      "uncertainty",
+      "evidence"
+    ],
+    "expected_source_types": [
+      "company document"
+    ],
+    "required_answer_sections": [
+      "不确定性",
+      "证据"
+    ]
+  },
+  {
+    "id": "tsla_quote_profile_risk",
+    "ticker": "TSLA",
+    "question": "查询 Tesla 可用的最新报价与公司估值字段，说明主要数据限制和风险。",
+    "expected_tools": [
+      "get_stock_price",
+      "get_company_profile"
+    ],
+    "expected_evidence_topics": [
+      "price",
+      "valuation",
+      "risk"
+    ],
+    "expected_source_types": [
+      "Global Quote",
+      "Company Overview"
+    ],
+    "required_answer_sections": [
+      "报价",
+      "估值",
+      "限制"
+    ]
+  }
+]

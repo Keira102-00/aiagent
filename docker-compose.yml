@@ -1,0 +1,20 @@
+services:
+  backend:
+    build: .
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      MCP_SERVER_COMMAND: python
+      MCP_SERVER_ARGS: "-m,financial_data_mcp.server"
+      RAG_PERSIST_DIRECTORY: /app/data/chroma
+      KNOWLEDGE_ALLOWED_DIRECTORY: /app/knowledge_documents
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/app/data/chroma
+      - ./knowledge_documents:/app/knowledge_documents:ro
+    restart: unless-stopped
+
+volumes:
+  chroma_data:

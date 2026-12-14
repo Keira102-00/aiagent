@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nvidia_facts_and_risks",
+    "ticker": "NVDA",
+    "question": "结合公司披露资料，概括 NVIDIA 数据中心业务增长的主要驱动因素及相关风险。",
+    "expected_tools": ["get_company_profile", "search_company_documents"],
+    "expected_evidence_topics": ["data center", "revenue", "risk"],
+    "expected_source_types": ["Alpha Vantage Company Overview", "company document"],
+    "required_answer_sections": ["growth drivers", "risks"]
+  },
+  {
+    "id": "nvidia_market_and_company",
+    "ticker": "NVDA",
+    "question": "给出 NVIDIA 最新可得股价，并结合公司资料说明当前估值讨论需要关注什么。",
+    "expected_tools": ["get_stock_price", "get_company_profile", "search_company_documents"],
+    "expected_evidence_topics": ["price", "valuation", "risk"],
+    "expected_source_types": ["Global Quote", "Company Overview", "company document"],
+    "required_answer_sections": ["latest available price", "valuation", "risk"]
+  }
+]
